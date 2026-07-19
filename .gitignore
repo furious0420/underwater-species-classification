@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Large checkpoints & run logs
+runs/*.pth
+runs/visualizations/
+
+# System / IDE files
+.DS_Store
+.idea/
+.vscode/
+predict_error.txt
+predict_samples.png
